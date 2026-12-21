@@ -223,11 +223,12 @@
 }
 
 .welcome-content h1 {
-  margin-bottom: 20px;
+  margin: 0 0 20px;
   font-size: clamp(38px, 7vw, 64px);
   line-height: 1.12;
   font-weight: 800;
   letter-spacing: -2px;
+  color: #895b3d;
 }
 
 .welcome-content h1 span {
